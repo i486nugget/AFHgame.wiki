@@ -1,0 +1,1 @@
+This is the first page of AFH's wiki.
